@@ -1,16 +1,17 @@
-Nexora Studios – Terms of Service
 
-Last updated: December 27, 2026
+SEIMARX – Terms of Service
+
+Last updated: December 28, 2026
 
 1. Introduction
 
-Welcome to Nexora Studios and Daily Gaming World News.
+Welcome to SEIMARX.
 
-By using our Discord application or services, you agree to these Terms of Service. If you do not agree, please stop using our services.
+By using our Discord application, news bot or other services, you agree to these Terms of Service. If you do not agree, please stop using our services.
 
 2. Our Services
 
-Daily Gaming World News is a Discord news bot that provides:
+SEIMARX provides digital news and information services, including:
 
 Gaming and video game news.
 
@@ -26,7 +27,7 @@ We may add, modify or remove features at any time.
 
 News articles, images and links may come from third-party websites and RSS feeds.
 
-Nexora Studios does not own or control all third-party content. We are not responsible for the accuracy, availability or content of external websites.
+SEIMARX does not own or control all third-party content. We are not responsible for the accuracy, availability or content of external websites.
 
 Please visit the original source for full articles and additional information.
 
@@ -40,7 +41,7 @@ Attempt to access systems without authorization.
 
 Use our services for illegal activities.
 
-Interfere with the operation of the bot.
+Interfere with the operation of our services.
 
 5. Availability
 
@@ -60,7 +61,7 @@ Our news content is provided for general informational purposes only. We do not 
 
 For questions or concerns regarding these Terms of Service, contact:
 
-Nexora Studios
+SEIMARX
 Email: eimar.lina.eu@gmail.com
 
-© 2026 Nexora Studios. All rights reserved.
+© 2026 SEIMARX. All rights reserved.
