@@ -1,10 +1,10 @@
-Nexora Studios – Privacy Policy
+SEIMARX – Privacy Policy
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 1. Introduction
 
-Nexora Studios respects your privacy. This Privacy Policy explains how Daily Gaming World News collects, uses and handles information when you use our Discord bot.
+SEIMARX respects your privacy. This Privacy Policy explains how SEIMARX processes information when you use our Discord bot and related services.
 
 2. Information We Process
 
@@ -58,7 +58,7 @@ We may update this Privacy Policy when our services or data practices change. Up
 
 For privacy-related questions, contact:
 
-Nexora Studios
+SEIMARX
 Email: eimar.lina.eu@gmail.com
 
-© 2026 Nexora Studios. All rights reserved.
+© 2026 SEIMARX. All rights reserved.
